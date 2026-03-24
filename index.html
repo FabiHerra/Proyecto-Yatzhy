@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Juego Yatzhy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/yatzhy.css">
+</head>
+<body>
+
+  <h1>Juego Yatzhy</h1>
+
+  
+  <div class="dados-container">
+    <div class="dado" id="dado1"><img src="imagenes/foto1.png" alt="Dado 1" /></div>
+    <div class="dado" id="dado2"><img src="imagenes/foto1.png" alt="Dado 2" /></div>
+    <div class="dado" id="dado3"><img src="imagenes/foto1.png" alt="Dado 3" /></div>
+    <div class="dado" id="dado4"><img src="imagenes/foto1.png" alt="Dado 4" /></div>
+    <div class="dado" id="dado5"><img src="imagenes/foto1.png" alt="Dado 5" /></div>
+  </div>
+
+  <button id="btn-jugar">Jugar</button>
+
+
+  <div class="tabla-contenedor">
+    <h2>Puntuación</h2>
+    <div class="contenedor-columnas">
+
+      
+      <div class="columna">
+        <div class="item"><input type="checkbox" id="1"><label for="1">1</label><input type="number" id="val1" readonly></div>
+        <div class="item"><input type="checkbox" id="2"><label for="2">2</label><input type="number" id="val2" readonly></div>
+        <div class="item"><input type="checkbox" id="3"><label for="3">3</label><input type="number" id="val3" readonly></div>
+        <div class="item"><input type="checkbox" id="4"><label for="4">4</label><input type="number" id="val4" readonly></div>
+        <div class="item"><input type="checkbox" id="5"><label for="5">5</label><input type="number" id="val5" readonly></div>
+        <div class="item"><input type="checkbox" id="6"><label for="6">6</label><input type="number" id="val6" readonly></div>
+        <div class="item"><input type="checkbox" id="suerte"><label for="suerte">Suerte</label><input type="number" id="valsuerte" readonly></div>
+      </div>
+
+      
+      <div class="columna">
+        <div class="item"><input type="checkbox" id="3x"><label for="3x">3 * X</label><input type="number" id="val3x" readonly></div>
+        <div class="item"><input type="checkbox" id="4x"><label for="4x">4 * X</label><input type="number" id="val4x" readonly></div>
+        <div class="item"><input type="checkbox" id="2_3"><label for="2_3">2/3</label><input type="number" id="val2_3" readonly></div>
+        <div class="item"><input type="checkbox" id="corta"><label for="corta">Escalera Corta</label><input type="number" id="valcorta" readonly></div>
+        <div class="item"><input type="checkbox" id="larga"><label for="larga">Escalera Larga</label><input type="number" id="vallarga" readonly></div>
+        <div class="item"><input type="checkbox" id="yachty"><label for="yachty">Yachty</label><input type="number" id="valyachty" readonly></div>
+        <div class="item total">
+          <label>Total:</label>
+          <input type="number" id="total" readonly>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="botones-tabla">
+      <button id="btn-asignar">Asignar Valor</button>
+      <button id="btn-reiniciar">Reiniciar</button>
+    </div>
+  </div>
+
+
+  <div id="mensaje-fin" class="oculto">
+    <p>¡Juego terminado! Tu puntaje final es <span id="puntaje-final"></span></p>
+  </div>
+
+  <script src="js/yatzhy.js"></script>
+</body>
+</html>
